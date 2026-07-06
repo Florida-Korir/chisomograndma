@@ -3,6 +3,8 @@ import { Heart, Sparkles, HandHeart } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Reveal } from "@/components/reveal";
 import { AmbientOrnaments, DriftingPetals, Divider } from "@/components/decor";
+import { FallingSurprises } from "@/components/falling-surprises";
+import { BirthdayMessageAndGifts } from "@/components/birthday";
 
 export default function Home() {
   return (
@@ -17,7 +19,7 @@ export default function Home() {
 
         <div className="relative z-10 flex flex-col items-center">
           <p className="mb-6 font-display text-sm uppercase tracking-[0.35em] text-wine/70 animate-fadeUp">
-            For My Grandmother
+            For Jacob
           </p>
 
           <div className="relative mb-8 h-40 w-40 shrink-0 sm:h-48 sm:w-48">
@@ -25,8 +27,8 @@ export default function Home() {
             <div className="absolute inset-[3px] rounded-full bg-cream" />
             <div className="absolute inset-[7px] overflow-hidden rounded-full border-2 border-white shadow-lg">
               <Image
-                src="/chisomo.jpg"
-                alt="Chisomo smiling"
+                src="/jaqobo.jfif"
+                alt="Jaqobo smiling"
                 fill
                 sizes="192px"
                 className="object-cover"
@@ -36,44 +38,39 @@ export default function Home() {
           </div>
 
           <h1 className="max-w-3xl text-balance font-display text-5xl font-semibold italic leading-tight text-wine sm:text-6xl md:text-7xl">
-            Happy Birthday, Grandma
+            Happy Birthday,J 🤍
           </h1>
 
           <p className="mt-5 font-display text-2xl text-gold sm:text-3xl">
-            With love from Chisomo
+            With love from Florida
           </p>
-
-          <p className="mt-8 max-w-md text-balance text-base leading-relaxed text-ink/80 sm:text-lg">
-            Today, our whole family pauses to celebrate the woman whose love
-            has quietly shaped us all.
-          </p>
-        </div>
-      </section>
-
-      {/* ---------- BIRTHDAY MESSAGE ---------- */}
-      <section className="relative px-6 py-20 sm:py-28">
+            <section className="relative px-6 py-20 sm:py-28">
         <Reveal className="mx-auto max-w-xl text-center">
           <Divider />
           <blockquote className="mt-8 text-balance font-display text-2xl italic leading-relaxed text-ink sm:text-3xl">
-            Grandma, thank you for every prayer whispered over my life, every
-            story that made me laugh, and every hug that made everything feel
-            okay. Today, I just want to celebrate you the way you have always
-            celebrated me.
+          Jaqobo, Jacob, J ~ Najua wewe ni sumbua sumbua sometimes, or rather its me, but I
+          really do celebrate you. I appreciate your heart, your presence, your
+          wisdom, and the way you make always understand some things.
           </blockquote>
           <p className="mt-8 font-display text-xl text-wine sm:text-2xl">
-            I love you more than words can hold.
+            Happy birthday J. 
           </p>
           <p className="mt-2 font-display text-lg italic text-gold">
-            — Chisomo
+            — Florida
           </p>
         </Reveal>
       </section>
-
+        </div>
+      </section>
+        <FallingSurprises />
+      {/* ---------- BIRTHDAY MESSAGE ---------- */}
+    
+        <BirthdayMessageAndGifts />
       {/* ---------- APPRECIATION CARDS ---------- */}
       <section className="relative px-6 py-16 sm:py-20">
         <Reveal className="mx-auto mb-14 max-w-xl text-center">
           <h2 className="text-balance font-display text-3xl font-semibold text-wine sm:text-4xl">
-            A Few of the Things We Cherish
+            A Few of the Things I Cherish
           </h2>
         </Reveal>
 
@@ -82,12 +79,12 @@ export default function Home() {
             <Card className="h-full transition-transform duration-300 hover:-translate-y-1">
               <CardHeader>
                 <Heart className="h-8 w-8 text-blushdeep" strokeWidth={1.5} />
-                <CardTitle>Love</CardTitle>
+                <CardTitle>Leadership</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-ink/75">
-                  For loving us without conditions, and making every room
-                  feel warmer just by being in it.
+                 From everything I have observed about you, you are a great leader, a humane one. That 
+                 is beautiful to watch in you.
                 </p>
               </CardContent>
             </Card>
@@ -97,12 +94,11 @@ export default function Home() {
             <Card className="h-full transition-transform duration-300 hover:-translate-y-1">
               <CardHeader>
                 <Sparkles className="h-8 w-8 text-gold" strokeWidth={1.5} />
-                <CardTitle>Wisdom</CardTitle>
+                <CardTitle>Humane</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-ink/75">
-                  For your stories and quiet advice, which have shaped who I
-                  am and who I am still becoming.
+                  You are very humane, you listen when its really important. Full of wisdom too. Sometimes you are sumbua, true, overally you are nice. 
                 </p>
               </CardContent>
             </Card>
@@ -112,12 +108,11 @@ export default function Home() {
             <Card className="h-full transition-transform duration-300 hover:-translate-y-1">
               <CardHeader>
                 <HandHeart className="h-8 w-8 text-wine" strokeWidth={1.5} />
-                <CardTitle>Kindness & Prayers</CardTitle>
+                <CardTitle>Deflect</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-ink/75">
-                  For every prayer said quietly over us, and every kindness
-                  you never asked to be thanked for.
+                  This one I don't like, you deflect a lot, and thought me how to do that too. It's a learning point to which you need to improve on.
                 </p>
               </CardContent>
             </Card>
@@ -131,21 +126,20 @@ export default function Home() {
         <Reveal className="relative z-10 mx-auto max-w-xl text-center">
           <Divider />
           <h2 className="mt-8 font-display text-3xl font-semibold text-wine sm:text-4xl">
-            Our Wish for You
+            A wish for you
           </h2>
           <p className="mt-6 text-balance font-display text-2xl italic leading-relaxed text-ink sm:text-3xl">
             May this new year bring you health, laughter, deep peace, and
             many more birthdays to come.
           </p>
           <p className="mt-8 text-lg text-wine sm:text-xl">
-            We love you, Grandma — today and always. 🌸
+            Once again, Happy birthday Jacob.🌸
           </p>
         </Reveal>
       </section>
-
       <footer className="px-6 pb-10 text-center">
         <p className="text-sm text-ink/50">
-          Made with love, for Grandma&apos;s birthday.
+          Made with love, for Jaqobo.
         </p>
       </footer>
       </div>
